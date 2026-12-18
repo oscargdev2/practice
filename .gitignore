@@ -1,0 +1,9 @@
+# practice (oscargdev2) local ignores
+.cache/
+.pytest_cache/
+*.swp
+tmp/
+*.swo
+*.log
+node_modules/
+dist/
